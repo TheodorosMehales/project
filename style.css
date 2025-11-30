@@ -1,0 +1,69 @@
+/* div {
+    display: flex;
+    flex-direction: column;
+} */
+
+#header{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: url("./images/Athens.avif");
+    /* border-radius:5px; */
+    background-size: cover;
+}
+#header-h3 {
+    color: white;
+    margin-top: 100px ;
+    background-color: darkcyan;
+    padding:5px 10px;
+}
+
+#header-h2{
+    color:white;
+    margin-top:5px;
+    margin-bottom:200px;
+    background-color:navy;
+    padding: 2px 7px;
+}
+
+#main {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: antiquewhite;
+}
+
+
+
+#header-three {
+ text-align: center;
+ margin-bottom: 0px;
+ margin-top: 0px;
+  background-color: antiquewhite;
+ 
+
+}
+.section{
+
+}
+
+.center{
+  text-align: center;
+} 
+
+
+.img {
+    width: 100px;
+    border-radius: 50%;
+    height:100px;
+}
+
+.card{
+    display: flex;
+    flex-direction: row;
+}
+#card-image{
+
+    width:180px;
+    border-radius: 5px;
+}
